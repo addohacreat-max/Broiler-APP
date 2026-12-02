@@ -20,7 +20,10 @@ nav{position:fixed;top:56px;bottom:0;inset-inline-start:0;width:210px;background
 nav button{display:flex;align-items:center;gap:12px;background:none;color:var(--mut);border-radius:0;padding:14px 18px;text-align:start;border-inline-start:3px solid transparent}nav button b{font-size:18px}
 nav button.on{color:var(--pri);background:var(--bg);border-inline-start-color:var(--pri)}
 @media(max-width:700px){nav{width:54px}nav button{justify-content:center;padding:14px 0}nav button span{display:none}main{margin-inline-start:54px!important;padding:10px!important}}
-.c2{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}svg{display:block;direction:ltr}.hs select,.hs textarea{width:100%}textarea{font:inherit;color:var(--tx);background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:8px;resize:vertical}.vhd{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-bottom:8px}.pr{display:none}@media print{body.po-mode #m>*:not(.po){display:none!important}}nav button{position:relative}.ic{position:relative}.bdg{position:absolute;top:-6px;inset-inline-end:-9px;background:var(--bad);color:#fff;border-radius:9px;font:700 10px system-ui;padding:1px 5px;font-style:normal}.bdg:empty{display:none}
+.c2{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}svg{display:block;direction:ltr}.hs select,.hs textarea{width:100%}textarea{font:inherit;color:var(--tx);background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:8px;resize:vertical}.vhd{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-bottom:8px}.pr{display:none}.egrid table{min-width:0}.egrid th,.egrid td{padding:2px 4px}.egrid th:first-child,.egrid td:first-child{position:sticky;inset-inline-start:0;background:var(--card);z-index:1}
+.egrid input.gc{width:86px;text-align:center;border:1px solid var(--bd);border-radius:0;padding:7px 4px;background:var(--card)}.egrid input.gc:focus{outline:2px solid var(--pri);background:var(--card)}
+.egrid input.dirty{background:#fff3a3;color:#222;outline:2px solid #e08a00}.egrid input.inv{outline:2px solid var(--bad);background:#ffd6d3;color:#222}
+.egrid input.m1{background:#ffe066;color:#222}.egrid input.m2{background:#d93025;color:#fff}.egrid input.hi{box-shadow:inset 0 0 0 3px #7a0f08}.egrid input.lw{background:#ffd6a5;color:#222}.egrid tr.tot td{font-weight:700;background:var(--bg)}@media print{body.po-mode #m>*:not(.po){display:none!important}}nav button{position:relative}.ic{position:relative}.bdg{position:absolute;top:-6px;inset-inline-end:-9px;background:var(--bad);color:#fff;border-radius:9px;font:700 10px system-ui;padding:1px 5px;font-style:normal}.bdg:empty{display:none}
 #toast{position:fixed;top:66px;left:50%;transform:translateX(-50%);background:var(--pri);color:#fff;padding:10px 22px;border-radius:10px;z-index:99;font-weight:600;box-shadow:0 4px 16px #0004;opacity:0;transition:opacity .25s;pointer-events:none;max-width:90vw;text-align:center}#toast.err{background:var(--bad)}
 .stp{display:flex;overflow-x:auto;padding:10px 0 4px}.stp .s{flex:1;min-width:92px;text-align:center;font-size:12px;position:relative}
 .stp .s i{display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;margin:0 auto 6px;background:var(--bd);color:var(--tx);font-style:normal;font-weight:700;position:relative;z-index:1}
@@ -69,7 +72,7 @@ const D = {"🐔 شركة دواجن الدوحة":"🐔 Addoha Poultry Company"
 "كل المزارع":"All farms","كل الدورات":"All cycles","من تاريخ":"From date","إلى تاريخ":"To date","اسم الطبيب":"Veterinarian","الكل":"All","مطلوب":"Required","غير مطلوب":"Not required","فحص معملي":"Lab test",
 "🔍 عرض":"🔍 Show","📗 تصدير Excel":"📗 Export Excel","📕 تصدير PDF":"📕 Export PDF","زيارة":"visits","سجل عنبر":"house records","لا توجد زيارات مطابقة":"No matching visits","تقرير الزيارات البيطرية":"Veterinary visits report",
 "الطبيب":"Veterinarian","الملاحظات":"Notes","الفحص المعملي":"Lab test","لا توجد بيانات للتصدير":"No data to export","تعذر تحميل مكتبة Excel (تحقق من الإنترنت)":"Could not load the Excel library (check your connection)",
-"في نافذة الطباعة اختر «حفظ بصيغة PDF»":"In the print dialog choose “Save as PDF”","تاريخ الطباعة:":"Printed on:","النسبة الحياتية %":"Livability %","الرصيد المتبقي":"Remaining birds","العلف / طائر (كجم)":"Feed / bird (kg)","متوسط الوزن (كجم)":"Average weight (kg)","الإجمالي / المتوسط":"Total / average","العلف / طائر لكل عنبر (كجم)":"Feed / bird by house (kg)","— اختر الصنف":"— Select the item","العمر من":"Age from","العمر إلى":"Age to","الأصناف ذات الرصيد أكبر من صفر فقط":"Only items with balance above zero","سجل الحالة:":"Status history:","تسجيل الفتح":"Opened (time / person)","تسجيل بدء العمل":"Work started (time / person)","تسجيل الحل":"Resolved (time / person)","المستودع المركزي":"Central warehouse","📦 الأرصدة":"📦 Balances","⬇️ وارد / صادر":"⬇️ In / Out","🔁 تحويل":"🔁 Transfer","🏭 أرصدة المزارع":"🏭 Farm balances","🧾 الأصناف":"🧾 Items","الكود":"Code","الإجمالي":"Total","الباتشات":"Batches","رقم الباتش":"Batch no.","الباتش":"Batch","الباتش المتاح":"Available batch",
+"في نافذة الطباعة اختر «حفظ بصيغة PDF»":"In the print dialog choose “Save as PDF”","تاريخ الطباعة:":"Printed on:","خلايا معدّلة":"cells changed","💡 انتقل بالأسهم أو Enter، والصق من Excel مباشرة. تتلوّن الخلايا المعدّلة حتى الحفظ":"💡 Move with arrows or Enter, and paste straight from Excel. Edited cells are highlighted until saved","📅 يوم واحد":"📅 Single day","🗓️ عدة أيام":"🗓️ Multiple days","المقياس":"Metric","عدد الأيام":"Number of days","⚠️ توجد قيم غير صحيحة (أرقام غير سالبة فقط)":"⚠️ Some values are invalid (non-negative numbers only)","النسبة الحياتية %":"Livability %","الرصيد المتبقي":"Remaining birds","العلف / طائر (كجم)":"Feed / bird (kg)","متوسط الوزن (كجم)":"Average weight (kg)","الإجمالي / المتوسط":"Total / average","العلف / طائر لكل عنبر (كجم)":"Feed / bird by house (kg)","— اختر الصنف":"— Select the item","العمر من":"Age from","العمر إلى":"Age to","الأصناف ذات الرصيد أكبر من صفر فقط":"Only items with balance above zero","سجل الحالة:":"Status history:","تسجيل الفتح":"Opened (time / person)","تسجيل بدء العمل":"Work started (time / person)","تسجيل الحل":"Resolved (time / person)","المستودع المركزي":"Central warehouse","📦 الأرصدة":"📦 Balances","⬇️ وارد / صادر":"⬇️ In / Out","🔁 تحويل":"🔁 Transfer","🏭 أرصدة المزارع":"🏭 Farm balances","🧾 الأصناف":"🧾 Items","الكود":"Code","الإجمالي":"Total","الباتشات":"Batches","رقم الباتش":"Batch no.","الباتش":"Batch","الباتش المتاح":"Available batch",
 "تسجيل حركة (وارد / صادر)":"Record a movement (in / out)","تحويل وارد":"Transfer in","تحويل صادر":"Transfer out","أرصدة المزرعة":"Farm balances","⚠️ أدخل رقم الباتش":"⚠️ Enter the batch number","⚠️ الكمية أكبر من الرصيد المتاح":"⚠️ Quantity exceeds the available balance",
 "من":"From","إلى":"To","تحويل صنف":"Transfer an item","💾 تنفيذ التحويل":"💾 Execute transfer","✅ تم التحويل":"✅ Transfer done","⚠️ المصدر والوجهة متطابقان":"⚠️ Source and destination are the same","⚠️ لا يوجد رصيد متاح للتحويل":"⚠️ No balance available to transfer",
 "آخر التحويلات":"Recent transfers","كود الصنف":"Item code","وصف الصنف":"Item description","💾 حفظ الصنف":"💾 Save item","✏️ تعديل صنف":"✏️ Edit item","⚠️ الكود أو الاسم مسجل مسبقاً":"⚠️ The code or name already exists","لا توجد أصناف":"No items","الأصناف":"Items","الإعدادات":"Settings","👥 المستخدمون":"👥 Users","🔑 الأدوار والصلاحيات":"🔑 Roles & permissions","📋 ملخص الصلاحيات":"📋 Permissions summary","الاسم":"Name","الدور (الوظيفة)":"Role (job title)","— بدون صلاحية":"— No access","فعّال":"Active","(حسابك)":"(you)",
@@ -108,7 +111,7 @@ const D = {"🐔 شركة دواجن الدوحة":"🐔 Addoha Poultry Company"
 const DM = Object.fromEntries(Object.entries(D).map(([k, v]) => [nz(k), v]));
 function tr(x) {
   const c = nz(x); if (!c) return x; let r = DM[c];
-  if (r === undefined) { r = c.replace(/تم حفظ (\d+) عنبر/, "Saved $1 houses").replace(/عنبر\s+(\d+)/g, "House $1").replace(/دورة\s+/g, "Cycle ").replace(/المتوسط/g, "Avg").replace(/انخفاض الوزن عند عمر (\d+) يوم/g, "Low weight at age $1 days").replace(/تم الحفظ — رقم الحالة/g, "Saved — case no.").replace(/تم إنشاؤها/g, "already created").replace(/تم الحفظ — رقم الطلب/g, "Saved — request no.").replace(/التطهير – المرحلة (\d+)/g, "Disinfection – stage $1"); if (r === c) return x; }
+  if (r === undefined) { r = c.replace(/تم حفظ (\d+) عنبر/, "Saved $1 houses").replace(/عنبر\s+(\d+)/g, "House $1").replace(/دورة\s+/g, "Cycle ").replace(/المتوسط/g, "Avg").replace(/تم حفظ (\d+) سجل/g, "Saved $1 records").replace(/انخفاض الوزن عند عمر (\d+) يوم/g, "Low weight at age $1 days").replace(/تم الحفظ — رقم الحالة/g, "Saved — case no.").replace(/تم إنشاؤها/g, "already created").replace(/تم الحفظ — رقم الطلب/g, "Saved — request no.").replace(/التطهير – المرحلة (\d+)/g, "Disinfection – stage $1"); if (r === c) return x; }
   return x.replace(x.trim(), () => r);
 }
 function trAll(root) {
@@ -186,28 +189,79 @@ async function dash() {
   ${cd("النفوق اليومي", chart(days.map(d => by[d].m), dlb, {line: 1}))}
   ${cd("استهلاك العلف اليومي (طن)", chart(days.map(d => by[d].f / 1000), dlb, {line: 1, dec: 1}))}</div>`;
 }
-let entryDate = "";
+let entryDate = "", emode = "day", emetric = "mortality", efrom = "", edays = 14, ER = {};
+const FL = [["mortality", "النفوق (طائر)"], ["feed_kg", "العلف المستهلك (كجم)"], ["avg_weight_g", "متوسط الوزن (جم)"], ["sold", "المباع (طائر)"]], WT_MIN = {0: 40, 7: 190, 14: 490, 21: 1000, 25: 1300, 28: 1500};
+const addDays = (iso, k) => { const d = new Date(iso + "T00:00:00Z"); d.setUTCDate(d.getUTCDate() + k); return d.toISOString().slice(0, 10); };
+// تنظيف القيمة الملصوقة: أرقام عربية، فواصل الآلاف، الفاصلة العشرية
+const gnum = v => { if (v == null) return ""; let t = String(v).replace(/[٠-٩]/g, d => "٠١٢٣٤٥٦٧٨٩".indexOf(d)).replace(/\s/g, ""); t = /^\d{1,3}(,\d{3})+(\.\d+)?$/.test(t) ? t.replace(/,/g, "") : t.replace(",", "."); return t; };
+// الانتقال بين الخلايا: Enter والأسهم (rtl: السهم الأيسر = العمود التالي)
+function gnav(key, r, c, R, C, rtl) {
+  if (key == "ArrowUp") return r > 0 ? [r - 1, c] : null;
+  if (key == "ArrowDown" || key == "Enter") return r < R - 1 ? [r + 1, c] : (key == "Enter" && c < C - 1 ? [0, c + 1] : null);
+  const st = key == "ArrowLeft" ? (rtl ? 1 : -1) : key == "ArrowRight" ? (rtl ? -1 : 1) : 0, nc = c + st; return st && nc >= 0 && nc < C ? [r, nc] : null;
+}
+// جمع الخلايا المعدّلة والتحقق منها
+function gCollect(inputs) {
+  const rows = {}, bad = [];
+  inputs.forEach(i => { const d = i.dataset, nv = gnum(i.value.trim()); if (nv === d.o) return; const f = d.f, num = nv === "" ? null : +nv;
+    if (num !== null && (isNaN(num) || num < 0 || ((f == "mortality" || f == "sold") && !Number.isInteger(num)) || (f == "avg_weight_g" && num == 0))) { bad.push(i); return; }
+    const k = d.h + "|" + d.d; (rows[k] = rows[k] || {house_id: d.h, rec_date: d.d, set: {}}).set[f] = num; });
+  return {rows: Object.values(rows), bad};
+}
+function gStyle(i) {
+  const d = i.dataset, nv = gnum(i.value.trim()), v = nv === "" ? null : +nv, cl = i.classList;
+  cl.toggle("dirty", nv !== d.o); cl.toggle("inv", v !== null && (isNaN(v) || v < 0));
+  if (d.f == "mortality") { cl.toggle("m1", v >= 40 && v <= 60); cl.toggle("m2", v > 80); cl.toggle("hi", v > ALERT_MORT); }
+  if (d.f == "avg_weight_g") { const mn = WT_MIN[d.a]; cl.toggle("lw", mn != null && v > 0 && v < mn); }
+}
+function gTotals(g) {
+  const S = {}, Rw = {}, multi = g.dataset.mode == "multi", avgW = g.dataset.avg == "1", acc = (o, k, x) => { (o[k] = o[k] || {s: 0, n: 0}).s += x; o[k].n++; };
+  [...g.querySelectorAll("input.gc")].forEach(i => { const v = gnum(i.value.trim()); if (v === "" || isNaN(+v)) return; acc(S, i.dataset.c, +v); if (multi) acc(Rw, i.dataset.r, +v); });
+  const out = (id, o, avg) => { const e = document.getElementById(id); if (e) e.textContent = o ? n(avg ? o.s / o.n : o.s, 1) : ""; };
+  Object.keys(S).concat(multi ? [] : ["0", "1", "2", "3"]).forEach(c => out("tt" + c, S[c], multi ? avgW : c == 2));
+  if (multi) Object.keys(Rw).forEach(r => out("rt" + r, Rw[r], avgW));
+  const dn = [...g.querySelectorAll("input.gc")].filter(i => i.classList.contains("dirty")).length, e = document.getElementById("dcn"); if (e) e.textContent = dn;
+}
+const gcell = (r, c, h, d, f, v, a) => `<td><input class="gc" inputmode="decimal" autocomplete="off" data-r="${r}" data-c="${c}" data-h="${h}" data-d="${d}" data-f="${f}" data-a="${a ?? ""}" data-o="${esc(v ?? "")}" value="${esc(v ?? "")}" title="${a ?? ""}"></td>`;
+async function afterSave(rows) {
+  const dates = [...new Set(rows.map(r => r.rec_date))], ids = rows.map(r => r.house_id), sleep = ms => new Promise(r => setTimeout(r, ms));
+  { const {count} = await sb.from("quality_issues").select("id", {count: "exact", head: true}).in("rec_date", dates).in("house_id", ids).neq("status", "closed"); if (count) { await sleep(1900); toast("⚠️ تم رصد انحراف جودة — راجع قسم الجودة", 1); } }
+  const hi = [...new Set(rows.filter(r => r.set.mortality > ALERT_MORT).map(r => r.rec_date))];
+  if (hi.length) { await sleep(1900); let fe = null; for (const d of hi) { const r = await sb.functions.invoke("notify-mortality", {body: {cycle_id: cur, date: d, lang: LANG}}); if (r.error) { fe = r.error; console.warn(r.error); } } toast(fe ? "⚠️ تعذر إرسال تنبيه البريد" : "⚠️ نفوق مرتفع! تم إرسال تنبيه بالبريد", !!fe); }
+}
 async function entry() {
-  $("#m").innerHTML = `<div class="row"><b>التاريخ:</b><input type="date" id="dt" data-keep="1" value="${entryDate || tdy()}"><button id="sv">💾 حفظ الكل</button></div><div class="hs" id="hs"></div>`;
-  const fill = async () => {
-    const d = $("#dt").value, {data} = await sb.from("daily_records").select("*").eq("rec_date", d).in("house_id", houses.map(h => h.id));
-    const m = Object.fromEntries((data || []).map(r => [r.house_id, r]));
-    $("#hs").innerHTML = houses.map(h => { const r = m[h.id], sv = !!r, v = f => r ? (r[f] ?? "") : "", dis = sv ? "disabled" : "", fld = (f, l, i) => `<label>${l}</label><input type="number" inputmode="${i}" min="0" step="any" data-f="${f}" value="${v(f)}" ${dis}>`;
-      return `<div class="card" data-h="${h.id}" data-saved="${sv ? 1 : 0}"><div class="vhd" style="margin:0"><b>عنبر ${h.no}</b>${ageTag(h, d)}${sv ? `<span style="color:var(--pri)">✅ تم الحفظ</span>` : ""}</div>
-      ${fld("mortality", "النفوق (طائر)", "numeric")}${fld("feed_kg", "العلف المستهلك (كجم)", "decimal")}${fld("avg_weight_g", "متوسط الوزن (جم)", "decimal")}${fld("sold", "المباع (طائر)", "numeric")}
-      ${sv ? `<div class="row" style="margin:8px 0 0"><button type="button" class="ghost" onclick="editH(this)">✏️ تعديل</button><button type="button" class="ghost" onclick="delH('${r.id}')">🗑 حذف</button></div>` : ""}</div>`; }).join("");
-  };
-  const hl = () => document.querySelectorAll('[data-f="mortality"]').forEach(i => { const f = () => i.style.borderColor = +i.value > ALERT_MORT ? "var(--bad)" : ""; i.oninput = f; f(); });
-  $("#dt").onchange = async () => { entryDate = $("#dt").value; await fill(); hl(); }; await fill(); hl();
+  const multi = emode == "multi", ds = entryDate || tdy(), ids = houses.map(h => h.id); efrom = efrom || addDays(tdy(), -13); edays = Math.max(1, Math.min(62, +edays || 14));
+  const dates = multi ? Array.from({length: edays}, (_, k) => addDays(efrom, k)) : [ds], met = multi ? emetric : "", ml = (FL.find(x => x[0] == met) || [])[1];
+  const mb = (k, l) => `<button class="${emode == k ? "" : "ghost"}" onclick="emode='${k}';render()">${l}</button>`;
+  $("#m").innerHTML = `<div class="card hs np" style="align-items:end"><div class="row" style="margin:0">${mb("day", "📅 يوم واحد")}${mb("multi", "🗓️ عدة أيام")}</div>
+  ${multi ? `${sel("em", "المقياس", FL.map(x => `<option value="${x[0]}">${x[1]}</option>`).join(""))}${inp("ef", "من تاريخ", "date", efrom)}${inp("ed", "عدد الأيام", "number", edays)}` : inp("dt", "التاريخ", "date", ds)}
+  <div class="row" style="margin:0"><button id="sv">💾 حفظ</button><span class="k"><b id="dcn">0</b> <span>خلايا معدّلة</span></span></div></div>
+  <div class="k np" style="margin:8px 0">💡 انتقل بالأسهم أو Enter، والصق من Excel مباشرة. تتلوّن الخلايا المعدّلة حتى الحفظ</div><div id="eg"></div>`;
+  if (multi) { $("#em").value = emetric; $("#em").onchange = e => { emetric = e.target.value; render(); }; $("#ef").onchange = e => { efrom = e.target.value; render(); }; $("#ed").onchange = e => { edays = e.target.value; render(); }; }
+  else $("#dt").onchange = e => { entryDate = e.target.value; render(); };
+  const {data} = await sb.from("daily_records").select("*").in("house_id", ids).gte("rec_date", dates[0]).lte("rec_date", dates[dates.length - 1]); ER = {}; (data || []).forEach(r => ER[r.house_id + "|" + r.rec_date] = r);
+  const g = $("#eg"), HT = houses.length ? null : "", ag = (h, d) => ageOf(h, d);
+  g.className = "card tw egrid"; g.dataset.mode = multi ? "multi" : "day"; g.dataset.avg = met == "avg_weight_g" ? "1" : "0"; g.dataset.rows = multi ? dates.length : houses.length; g.dataset.cols = multi ? houses.length : 4;
+  g.innerHTML = multi ? `<table><tr><th>التاريخ</th>${houses.map(h => `<th>عنبر ${h.no}</th>`).join("")}<th>${met == "avg_weight_g" ? "المتوسط" : "الإجمالي"}</th></tr>${dates.map((d, r) => `<tr><td><b>${d}</b></td>${houses.map((h, c) => { const rec = ER[h.id + "|" + d]; return gcell(r, c, h.id, d, met, rec ? rec[met] : "", ag(h, d)); }).join("")}<td id="rt${r}"></td></tr>`).join("")}<tr class="tot"><td>${met == "avg_weight_g" ? "المتوسط" : "الإجمالي"}</td>${houses.map((h, c) => `<td id="tt${c}"></td>`).join("")}<td></td></tr></table>`
+   : `<table><tr><th>العنبر</th><th>العمر</th>${FL.map(f => `<th>${f[1]}</th>`).join("")}<th></th></tr>${houses.map((h, r) => { const rec = ER[h.id + "|" + ds], a = ag(h, ds); return `<tr><td><b>عنبر ${h.no}</b> ${rec ? "✅" : ""}</td><td>${a != null && a >= 0 ? a : ""}</td>${FL.map((f, c) => gcell(r, c, h.id, ds, f[0], rec ? rec[f[0]] : "", a)).join("")}<td>${rec ? `<button type="button" class="ghost" onclick="delH('${rec.id}')">🗑</button>` : ""}</td></tr>`; }).join("")}<tr class="tot"><td>الإجمالي / المتوسط</td><td></td>${FL.map((f, c) => `<td id="tt${c}"></td>`).join("")}<td></td></tr></table>`;
+  [...g.querySelectorAll("input.gc")].forEach(gStyle); gTotals(g);
+  g.addEventListener("focusin", ev => { if (ev.target.classList && ev.target.classList.contains("gc")) ev.target.select(); });
+  g.addEventListener("input", ev => { const i = ev.target; if (i.classList && i.classList.contains("gc")) { gStyle(i); gTotals(g); } });
+  g.addEventListener("keydown", ev => {
+    const i = ev.target; if (!(i.classList && i.classList.contains("gc"))) return; let key = ev.key; if (key == "Enter" && ev.shiftKey) key = "ArrowUp"; if (!["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Enter"].includes(key)) return;
+    if ((key == "ArrowLeft" || key == "ArrowRight") && !(i.value === "" || (i.selectionStart === 0 && i.selectionEnd === i.value.length))) return;
+    const p = gnav(key, +i.dataset.r, +i.dataset.c, +g.dataset.rows, +g.dataset.cols, document.documentElement.dir == "rtl"); if (!p) return; ev.preventDefault();
+    const t = g.querySelector(`input.gc[data-r="${p[0]}"][data-c="${p[1]}"]`); if (t) t.focus();
+  });
+  g.addEventListener("paste", ev => {
+    const i = ev.target; if (!(i.classList && i.classList.contains("gc"))) return; const txt = (ev.clipboardData || window.clipboardData).getData("text").replace(/\r/g, "").replace(/\n+$/, ""); if (!/[\t\n]/.test(txt)) return; ev.preventDefault();
+    txt.split("\n").forEach((row, a) => row.split("\t").forEach((v, b) => { const t = g.querySelector(`input.gc[data-r="${+i.dataset.r + a}"][data-c="${+i.dataset.c + b}"]`); if (t && !t.disabled) { t.value = gnum(v.trim()); gStyle(t); } })); gTotals(g);
+  });
   $("#sv").onclick = async () => {
-    const d = $("#dt").value, rows = [];
-    document.querySelectorAll("[data-h]").forEach(el => { if (el.dataset.saved == "1") return; const h = houses.find(x => x.id == el.dataset.h), o = {house_id: h.id, rec_date: d, age: ageOf(h, d)}, ed = el.dataset.saved == "2"; let any = ed;
-      el.querySelectorAll("input").forEach(i => { if (ed) o[i.dataset.f] = i.value === "" ? null : +i.value; else if (i.value !== "") { o[i.dataset.f] = +i.value; any = true; } }); if (any) rows.push(o); });
-    if (!rows.length) return toast("⚠️ لا توجد بيانات جديدة للحفظ", 1);
-    const {error} = await sb.from("daily_records").upsert(rows, {onConflict: "house_id,rec_date"}); if (error) return toast("❌ " + error.message, 1);
-    toast(`✅ تم حفظ ${rows.length} عنبر`); refreshSum(); await fill(); hl();
-    { const {count} = await sb.from("quality_issues").select("id", {count: "exact", head: true}).eq("rec_date", d).in("house_id", rows.map(r => r.house_id)).neq("status", "closed"); if (count) { await new Promise(r => setTimeout(r, 1900)); toast("⚠️ تم رصد انحراف جودة — راجع قسم الجودة", 1); } }
-    if (rows.some(r => r.mortality > ALERT_MORT)) { await new Promise(r => setTimeout(r, 1900)); const {error: fe} = await sb.functions.invoke("notify-mortality", {body: {cycle_id: cur, date: d, lang: LANG}}); if (fe) console.warn(fe); toast(fe ? "⚠️ تعذر إرسال تنبيه البريد" : "⚠️ نفوق مرتفع! تم إرسال تنبيه بالبريد", !!fe); }
+    const {rows, bad} = gCollect([...g.querySelectorAll("input.gc")]); if (bad.length) { bad[0].focus(); return toast("⚠️ توجد قيم غير صحيحة (أرقام غير سالبة فقط)", 1); } if (!rows.length) return toast("⚠️ لا توجد بيانات جديدة للحفظ", 1);
+    const up = rows.map(r => { const h = houses.find(x => x.id == r.house_id) || {}, b = ER[r.house_id + "|" + r.rec_date] || {}; return {house_id: r.house_id, rec_date: r.rec_date, age: ageOf(h, r.rec_date), mortality: b.mortality ?? null, feed_kg: b.feed_kg ?? null, avg_weight_g: b.avg_weight_g ?? null, sold: b.sold ?? null, ...r.set}; });
+    const {error} = await sb.from("daily_records").upsert(up, {onConflict: "house_id,rec_date"}); if (error) return toast("❌ " + error.message, 1);
+    toast(multi ? `✅ تم حفظ ${up.length} سجل` : `✅ تم حفظ ${up.length} عنبر`); refreshSum(); render(); await afterSave(rows);
   };
 }
 function editH(b) { const el = b.closest("[data-h]"); el.dataset.saved = "2"; el.querySelectorAll("input").forEach(i => i.disabled = false); b.closest(".row").remove(); toast("✏️ عدّل القيم ثم اضغط حفظ الكل"); }
@@ -681,7 +735,7 @@ async function maint() {
 // ===== أرقام الدورات =====
 const DEF_CODES = ["5-26", "6-26", "7-26", "8-26", "9-26", "1-27", "2-27", "3-27", "4-27", "5-27", "6-27", "7-27", "8-27", "9-27"], PER_YEAR = 9;
 let CODES = [...DEF_CODES], pcode = "";
-async function loadCodes() { const {data, error} = await sb.from("cycle_codes").select("code,year,seq").order("year").order("seq"); const L = (data || []).map(x => x.code).filter(Boolean); if (!error && L.length) CODES = L; }
+async function loadCodes() { const {data, error} = await sb.from("cycle_codes").select("code,year,seq").order("year").order("seq"); const L = (data || []).map(x => x.code).filter(c => /^\d{1,2}-\d{2}$/.test(c || "")); if (!error && L.length) CODES = L; }
 const nextCode = () => { const [q, y] = CODES[CODES.length - 1].split("-").map(Number); return q < PER_YEAR ? `${q + 1}-${String(y).padStart(2, "0")}` : `1-${String(y + 1).padStart(2, "0")}`; };
 const cField = () => `<div><label>رقم الدورة</label><div style="display:flex;gap:6px"><select id="sc" style="flex:1">${CODES.map(c => `<option value="${c}" ${c == pcode ? "selected" : ""}>${c}</option>`).join("")}</select><button type="button" class="ghost" data-nolock="1" title="إضافة رقم دورة" onclick="togCode()">➕</button></div>
   <div id="nc" style="display:none;gap:6px;margin-top:6px"><input id="nci" value="${nextCode()}" style="flex:1"><button type="button" onclick="saveCode()">حفظ</button></div><div id="nce" class="bad" style="font-size:12px"></div></div>`;
@@ -772,7 +826,7 @@ async function loadMe() {
 }
 // وضع القراءة فقط: يقفل الإدخال ويخفي أزرار التغيير ويُبقي التصفية والتصدير والطباعة
 const KEEP_ID = ["fa", "fx", "fp", "ra", "rx", "rp", "xa", "xx", "xp", "csv", "sx", "sp", "dx", "dp"];
-const keepBtn = (oc, id, keep) => !!keep || KEEP_ID.includes(id) || (/^(sub|vsub|lsub|msub|qsec|fsf|ssub|wsub|print\()/.test(oc) && !/(vsub='new'|lsub='sched'|wsub='mv'|wsub='xfer')/.test(oc));
+const keepBtn = (oc, id, keep) => !!keep || KEEP_ID.includes(id) || (/^(sub|vsub|lsub|msub|qsec|fsf|ssub|wsub|emode|print\()/.test(oc) && !/(vsub='new'|lsub='sched'|wsub='mv'|wsub='xfer')/.test(oc));
 function applyRO() {
   const m = document.getElementById("m"); if (!m || !ME) return;
   if (can(tab, "full")) return;
